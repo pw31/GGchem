@@ -40,7 +40,7 @@
       ! ***  read the structure  ***
       !-----------------------------
       if ((index(struc_file,'~')==1).or.
-     &    (index(struc_file,'/')==1)) then 
+     &    (index(struc_file,'/')>0)) then 
         filename = trim(struc_file)
       else
         filename = 'structures/'//trim(struc_file)
